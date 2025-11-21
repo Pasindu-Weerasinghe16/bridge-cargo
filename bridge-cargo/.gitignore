@@ -1,0 +1,42 @@
+# Node dependencies
+node_modules/
+
+# Build output
+dist/
+.vite/
+
+# Logs & diagnostics
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Editor settings
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Coverage / test output
+coverage/
+
+# Misc caches
+.cache/
+
+# Optional lockfiles (keep the one you use)
+# Uncomment if you want to ignore alternates
+# yarn.lock
+# pnpm-lock.yaml
+# package-lock.json
